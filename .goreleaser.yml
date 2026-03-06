@@ -29,15 +29,3 @@ archives:
     format_overrides:
       - goos: windows
         format: zip
-
-brews:
-  - name: oon-terraforming
-    homepage: https://github.com/onlineornot/oon-terraforming
-    description: Export OnlineOrNot resources as Terraform configuration
-    license: MPL-2.0
-    repository:
-      owner: onlineornot
-      name: homebrew-tap
-    commit_author:
-      name: onlineornot-bot
-      email: bot@onlineornot.com
